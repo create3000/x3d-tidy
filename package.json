@@ -1,6 +1,6 @@
 {
   "name": "x3d-tidy",
-  "version": "3.2.5",
+  "version": "3.2.6",
   "description": "X3D Converter, Beautifier and Minimizer",
   "main": "src/main.js",
   "bin": {
@@ -59,13 +59,13 @@
   },
   "dependencies": {
     "colors": "^1.4.0",
-    "x_ite": "^16.8.1",
-    "x_ite-node": "^2.3.5",
+    "x_ite": "^16.9.0",
+    "x_ite-node": "^2.3.6",
     "x_ite-off-parser": "^1.4.0",
     "x_ite-sog-parser": "^2.2.0",
     "x_ite-spz-parser": "^2.2.0",
     "x_ite-vrml1-parser": "^1.1.0",
-    "x3d-traverse": "^3.0.3",
+    "x3d-traverse": "^3.1.0",
     "yargs": "^18.2.0"
   },
   "devDependencies": {
