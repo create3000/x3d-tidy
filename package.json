@@ -65,13 +65,13 @@
     "x_ite-sog-parser": "^2.2.0",
     "x_ite-spz-parser": "^2.2.0",
     "x_ite-vrml1-parser": "^1.1.0",
-    "x3d-traverse": "^3.1.0",
+    "x3d-traverse": "^3.1.11",
     "yargs": "^18.2.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "eslint": "^10.14.0",
-    "globals": "^17.13.0",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
     "shell-tools": "^1.1.9"
   },
   "allowScripts": {
